@@ -13,6 +13,13 @@ public class PainelDeEstudos {
         String name = sc.nextLine();
 
         System.out.println("Olá, "+ name + "! Bem-vinda ao seu Painel de Estudos.");
+        System.out.print("Digite dua idade: ");
+        int age = sc.nextInt();
+        System.out.println("Idade registrada: " + age + "anos");
+
+        System.out.print("Quantas horas por dia você estuda Java? ");
+        double studyHours = sc.nextDouble();
+        System.out.println("Meta diária: " + studyHours + " horas de estudo");
         
         sc.close();
 
